@@ -1,0 +1,36 @@
+{
+  "video": {
+    "source": 0,
+    "rtsp_url": "rtsp://example.com/stream",
+    "use_rtsp": false
+  },
+  "detection": {
+    "skip_frames": 2,
+    "confidence_threshold": 0.5,
+    "face_model": "yolov8n-face.pt"
+  },
+  "recognition": {
+    "model_name": "opencv",
+    "similarity_threshold": 0.75,
+    "embedding_size": 128
+  },
+  "tracking": {
+    "max_disappeared": 30,
+    "max_distance": 50
+  },
+  "logging": {
+    "log_file": "logs/events.log",
+    "image_dir": "logs/entries",
+    "log_level": "INFO"
+  },
+  "database": {
+    "type": "sqlite",
+    "path": "face_tracker.db"
+  },
+  "display": {
+    "show_video": true,
+    "save_output": false,
+    "output_path": "output/processed_video.mp4"
+  }
+}
+
